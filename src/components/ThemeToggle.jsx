@@ -55,11 +55,11 @@ export default function ThemeToggle() {
       type="button"
       aria-label={`Switch to ${resolvedTheme === 'dark' ? 'light' : 'dark'} theme`}
       title={`Switch to ${resolvedTheme === 'dark' ? 'light' : 'dark'} theme`}
-      className="toggle-btn"
+      className="toggle-btn group"
       onClick={toggleTheme}
     >
-      <SunIcon className={`h-5 w-5 fill-none stroke-current ${resolvedTheme === 'dark' ? 'hidden' : 'block'}`} />
-      <MoonIcon className={`h-5 w-5 fill-none stroke-current ${resolvedTheme === 'dark' ? 'block' : 'hidden'}`} />
+      <SunIcon className={`h-6 w-6 fill-zinc-100 stroke-zinc-500 transition group-hover:fill-zinc-200 group-hover:stroke-zinc-700 ${resolvedTheme === 'dark' ? 'hidden' : 'block'}`} />
+      <MoonIcon className={`h-6 w-6 fill-zinc-700 stroke-zinc-500 transition group-hover:stroke-zinc-400 ${resolvedTheme === 'dark' ? 'block' : 'hidden'}`} />
     </button>
   );
 }

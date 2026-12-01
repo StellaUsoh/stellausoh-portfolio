@@ -25,8 +25,8 @@
 }
 
 @layer components {
-  /* Shared style for the cursor and theme toggles: visible on both white and black */
+  /* Shared style for the cursor and theme toggles: the original soft look, with a faint ring so it shows on white */
   .toggle-btn {
-    @apply inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-300 bg-zinc-100 text-zinc-700 transition hover:border-zinc-400 hover:text-zinc-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#88051E] dark:border-zinc-600 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:border-zinc-400 dark:hover:text-white dark:focus-visible:outline-[#FEF8C4];
+    @apply inline-flex items-center justify-center rounded-full bg-white/90 px-3 py-2 shadow-lg shadow-zinc-800/5 ring-1 ring-zinc-900/10 backdrop-blur transition hover:ring-zinc-900/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#88051E] dark:bg-zinc-800/90 dark:ring-white/10 dark:hover:ring-white/20 dark:focus-visible:outline-[#FEF8C4];
   }
 }
