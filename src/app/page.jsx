@@ -76,7 +76,7 @@ export default function Home() {
             </p>
             <p>
               For about 2 years, I have worked with startups, founders, and
-              organizations across Edtech, Ecommerce, Climatetech, and Proptech,
+              organizations across Fintech, Edtech, Ecommerce, Climatetech, and Proptech,
               shipping products and getting things built.
             </p>
           </div>
