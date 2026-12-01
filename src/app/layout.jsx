@@ -17,8 +17,8 @@ export const metadata = {
     template: '%s | Stella Usoh',
     default: 'Stella Usoh | Product Manager',
   },
-  description: 'Stella Usoh is a Product Manager based in Nigeria with 2 years of experience building digital products across SaaS, Fintech, Edtech, Proptech, and Climatetech.',
-  keywords: ['Stella Usoh', 'Product Manager', 'Product Owner', 'Project Manager', 'Product Manager Nigeria', 'Product Manager in Nigeria', 'Product Manager Lagos Nigeria', 'Product Manager Abuja Nigeria', 'SaaS Fintech Edtech Proptech Climatetech Product Manager', 'Mid-level Product Manager Nigeria', 'Product Tinkerer', 'digital products Nigeria'],
+  description: 'Stella Usoh is a Product Manager based in Nigeria with 2 years of experience building digital products across Fintech, Edtech, Ecommerce, Climatetech, and Proptech.',
+  keywords: ['Stella Usoh', 'Product Manager', 'Product Owner', 'Project Manager', 'Product Manager Nigeria', 'Product Manager in Nigeria', 'Product Manager Lagos Nigeria', 'Product Manager Abuja Nigeria', 'Fintech Edtech Ecommerce Climatetech Proptech Product Manager', 'Mid-level Product Manager Nigeria', 'Product Tinkerer', 'digital products Nigeria'],
   authors: [{ name: 'Stella Usoh', url: 'https://stellausoh.xyz' }],
   creator: 'Stella Usoh',
   openGraph: {
@@ -27,12 +27,12 @@ export const metadata = {
     url: 'https://stellausoh.xyz',
     siteName: 'Stella Usoh',
     title: 'Stella Usoh | Product Manager',
-    description: 'Stella Usoh is a Product Manager based in Nigeria with 2 years of experience building digital products across SaaS, Fintech, Edtech, Proptech, and Climatetech.',
+    description: 'Stella Usoh is a Product Manager based in Nigeria with 2 years of experience building digital products across Fintech, Edtech, Ecommerce, Climatetech, and Proptech.',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Stella Usoh | Product Manager',
-    description: 'Stella Usoh is a Product Manager based in Nigeria with 2 years of experience building digital products across SaaS, Fintech, Edtech, Proptech, and Climatetech.',
+    description: 'Stella Usoh is a Product Manager based in Nigeria with 2 years of experience building digital products across Fintech, Edtech, Ecommerce, Climatetech, and Proptech.',
     creator: '@ARealLifeStar',
   },
   robots: {
