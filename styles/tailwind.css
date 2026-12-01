@@ -25,8 +25,13 @@
 }
 
 @layer components {
-  /* Shared style for the cursor and theme toggles: the original soft look, with a faint ring so it shows on white */
-  .toggle-btn {
-    @apply inline-flex items-center justify-center rounded-full bg-white/90 px-3 py-2 shadow-lg shadow-zinc-800/5 ring-1 ring-zinc-900/10 backdrop-blur transition hover:ring-zinc-900/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#88051E] dark:bg-zinc-800/90 dark:ring-white/10 dark:hover:ring-white/20 dark:focus-visible:outline-[#FEF8C4];
+  /* Bookmark ribbon toggles. The button stays rectangular so its keyboard focus ring is never clipped;
+     the ribbon shape lives on the inner span. */
+  .ribbon-btn {
+    @apply relative inline-flex items-start rounded-b-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#88051E] dark:focus-visible:outline-[#FEF8C4];
+  }
+  .ribbon {
+    @apply flex h-12 w-8 items-center justify-center bg-[#88051E] pb-2 text-[#FEF8C4] motion-safe:transition-all motion-safe:duration-300 group-hover:h-14 dark:bg-[#FEF8C4] dark:text-[#88051E];
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%);
   }
 }

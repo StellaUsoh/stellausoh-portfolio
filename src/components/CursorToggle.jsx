@@ -51,9 +51,11 @@ export default function CursorToggle() {
       aria-pressed={!books}
       aria-label={books ? 'Use standard cursor' : 'Use book cursor'}
       title={books ? 'Use standard cursor' : 'Use book cursor'}
-      className="toggle-btn group hidden [@media(hover:hover)]:inline-flex"
+      className="ribbon-btn group hidden [@media(hover:hover)]:inline-flex"
     >
-      {books ? <BookIcon className="h-6 w-6 fill-zinc-100 stroke-zinc-500 transition group-hover:stroke-zinc-700 dark:fill-zinc-700 dark:group-hover:stroke-zinc-400" /> : <PointerIcon className="h-6 w-6 fill-zinc-100 stroke-zinc-500 transition group-hover:stroke-zinc-700 dark:fill-zinc-700 dark:group-hover:stroke-zinc-400" />}
+      <span className="ribbon">
+        {books ? <BookIcon className="h-5 w-5 fill-none stroke-current" /> : <PointerIcon className="h-5 w-5 fill-none stroke-current" />}
+      </span>
     </button>
   );
 }

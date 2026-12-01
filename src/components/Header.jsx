@@ -13,7 +13,7 @@ export function Header() {
               <div className="pointer-events-auto">
                 <Greeting />
               </div>
-              <div className="pointer-events-auto flex items-center gap-2">
+              <div className="pointer-events-auto -mt-6 flex items-start gap-2 self-start">
                 <CursorToggle />
                 <ThemeToggle />
               </div>
