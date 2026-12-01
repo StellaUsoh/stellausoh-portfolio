@@ -75,9 +75,8 @@ export default function Home() {
               I do this as a product manager.
             </p>
             <p>
-              I started out working in project management. That means I understand what it takes to build a product and how to drive delivery and monitor progress.
               For about 2 years, I have worked with startups, founders, and
-              organizations across Edtech, Ecommerce, and Proptech;
+              organizations across Edtech, Ecommerce, Climatetech, and Proptech,
               shipping products and getting things built.
             </p>
           </div>
