@@ -20,6 +20,7 @@ const greetings = [
   { text: '¡Hola!', lang: 'es' },                 // Spanish
   { text: '안녕!', lang: 'ko' },                   // Korean
   { text: 'こんにちは', lang: 'ja' },               // Japanese
+  { text: 'Bienvenue', lang: 'fr' },              // French
 ];
 
 const INTERVAL_MS = 2400;
