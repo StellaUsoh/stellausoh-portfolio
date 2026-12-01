@@ -27,12 +27,10 @@ module.exports = {
     extend: {
       colors: {
         buttercream: '#FEF8C4',
-        extend: {
-  colors: {
-    buttercream: '#FEF8C4',
-    cherry: '#88051E',
-  },
-},
+        cherry: '#88051E',
+      },
+      fontFamily: {
+        display: ['var(--font-newsreader)', 'Georgia', 'serif'],
       },
     },
   },

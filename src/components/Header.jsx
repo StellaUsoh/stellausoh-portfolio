@@ -1,5 +1,7 @@
 import { Container } from './Container'
 import ThemeToggle from './ThemeToggle'
+import CursorToggle from './CursorToggle'
+import { Greeting } from './Greeting'
 
 export function Header() {
   return (
@@ -7,13 +9,13 @@ export function Header() {
       <header className="pointer-events-none relative z-50 flex flex-none flex-col">
         <div className="top-0 z-10 h-16 pt-6">
           <Container className="w-full">
-            <div className="">
-              <div className="flex justify-between items-center">
-                <div className="pointer-events-auto">
-                </div>
-                <div className="pointer-events-auto">
-                  <ThemeToggle />
-                </div>
+            <div className="flex justify-between items-center">
+              <div className="pointer-events-auto">
+                <Greeting />
+              </div>
+              <div className="pointer-events-auto flex items-center gap-2">
+                <CursorToggle />
+                <ThemeToggle />
               </div>
             </div>
           </Container>

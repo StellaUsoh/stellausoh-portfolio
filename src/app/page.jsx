@@ -51,7 +51,7 @@ export default function Home() {
           <div className="max-w-xs px-2.5 lg:max-w-none">
             <Image
               src={portraitImage}
-              alt="Stella Usoh"
+              alt="Stella Usoh in black and white, looking out over the water from a waterfront railing"
               sizes="(min-width: 1024px) 24rem, 16rem"
               className="aspect-square rotate-3 rounded-2xl bg-zinc-100 object-cover object-top dark:bg-zinc-800 shadow-xl"
             />
@@ -62,11 +62,11 @@ export default function Home() {
           className="lg:order-first lg:row-span-2"
           variants={textVariants}
         >
-          <h1 className="text-4xl font-bold tracking-tight text-zinc-800 sm:text-5xl dark:text-zinc-100">
+          <h1 className="font-display text-4xl font-medium tracking-tight text-zinc-800 sm:text-5xl dark:text-zinc-100">
             Stella Usoh
           </h1>
-          <p className="mt-2 text-xl font-semibold text-zinc-600 dark:text-zinc-400">
-             <em>Product Tinkerer</em>
+          <p className="mt-2 font-display text-2xl italic text-zinc-600 dark:text-zinc-400">
+             Product Tinkerer
           </p>
           <div className="mt-4 space-y-7 text-base text-zinc-600 dark:text-zinc-400">
             <p>Hi, I am Stella.</p>
@@ -76,7 +76,7 @@ export default function Home() {
             </p>
             <p>
               I started out working in project management. That means I understand what it takes to build a product and how to drive delivery and monitor progress.
-              For about 4 years, I have worked with startups, founders, and
+              For about 2 years, I have worked with startups, founders, and
               organizations across Edtech, Ecommerce, and Proptech;
               shipping products and getting things built.
             </p>
