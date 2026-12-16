@@ -66,7 +66,7 @@ export default function Home() {
             Stella Usoh
           </h1>
           <p className="mt-2 font-display text-2xl italic text-zinc-600 dark:text-zinc-400">
-             Product Tinkerer
+             Product Manager · AI-native
           </p>
           <div className="mt-4 space-y-7 text-base text-zinc-600 dark:text-zinc-400">
             <p>Hi, I am Stella.</p>
